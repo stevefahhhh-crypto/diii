@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Steve's Game Hub</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial, sans-serif;
+  background:#0f0f0f;
+  color:white;
+}
+
+header{
+  background:#111;
+  padding:20px;
+  text-align:center;
+  border-bottom:2px solid #00ffcc;
+}
+
+header h1{
+  color:#00ffcc;
+  font-size:45px;
+}
+
+header p{
+  color:#aaa;
+  margin-top:10px;
+}
+
+.games{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+  padding:30px;
+}
+
+.card{
+  background:#1b1b1b;
+  border-radius:15px;
+  overflow:hidden;
+  transition:0.3s;
+  box-shadow:0 0 10px rgba(0,0,0,0.5);
+}
+
+.card:hover{
+  transform:scale(1.05);
+}
+
+.card img{
+  width:100%;
+  height:170px;
+  object-fit:cover;
+}
+
+.card-content{
+  padding:15px;
+  text-align:center;
+}
+
+.card-content h2{
+  margin-bottom:10px;
+  color:#00ffcc;
+}
+
+.card-content p{
+  color:#bbb;
+  margin-bottom:15px;
+}
+
+.play-btn{
+  display:inline-block;
+  padding:10px 20px;
+  background:#00ffcc;
+  color:black;
+  text-decoration:none;
+  border-radius:8px;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+.play-btn:hover{
+  background:white;
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  color:#666;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🎮 Steve's Game Hub</h1>
+  <p>Best Browser Games Online</p>
+</header>
+
+<div class="games">
+
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/4/4d/Geometry_Dash_Logo.png">
+    <div class="card-content">
+      <h2>Geometry Dash</h2>
+      <p>Rhythm platform game</p>
+      <a class="play-btn" href="https://geometrydash.io/" target="_blank">Play</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://www.google.com/logos/fnbx/snake_arcade/v5/snake_arcade.png">
+    <div class="card-content">
+      <h2>Google Snake</h2>
+      <p>Classic snake arcade</p>
+      <a class="play-btn" href="https://www.google.com/fbx?fbx=snake_arcade" target="_blank">Play</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/7/7c/Minecraft_cross_platform_logo.png">
+    <div class="card-content">
+      <h2>Minecraft Classic</h2>
+      <p>Original browser Minecraft</p>
+      <a class="play-btn" href="https://classic.minecraft.net/" target="_blank">Play</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Original_Tetris_logo.svg">
+    <div class="card-content">
+      <h2>Tetris</h2>
+      <p>Classic puzzle game</p>
+      <a class="play-btn" href="https://tetris.com/play-tetris" target="_blank">Play</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://assets-prd.ignimgs.com/2022/03/17/slope-button-fin-1647536916756.jpg">
+    <div class="card-content">
+      <h2>Slope</h2>
+      <p>Fast rolling arcade game</p>
+      <a class="play-btn" href="https://slopegame.io/" target="_blank">Play</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://play-lh.googleusercontent.com/2h0wQ2r7u7Y7fQ5f4rM5zQ">
+    <div class="card-content">
+      <h2>Cookie Clicker</h2>
+      <p>Idle clicking game</p>
+      <a class="play-btn" href="https://cookieclicker.ee/" target="_blank">Play</a>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 Steve's Game Hub
+</footer>
+
+</body>
+</html>
